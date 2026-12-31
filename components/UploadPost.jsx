@@ -65,7 +65,7 @@ if (data.image) {
     formData.append("image", data.image);
 }
 setLoading(true)
-const res=await fetch("http://localhost:3000/api/upload-post",{
+const res=await fetch("/api/upload-post",{
     method:"POST",
     body:formData
 })

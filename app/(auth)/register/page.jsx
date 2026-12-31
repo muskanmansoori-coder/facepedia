@@ -59,7 +59,7 @@ formData.set("email", data.email);
 formData.set("password", data.password);
 formData.set("profile_pic", data.profile_pic);
 
-const response =await fetch("http://localhost:3000/api/register",{
+const response =await fetch("/api/register",{
   method:"POST",
   body:formData
 }) 

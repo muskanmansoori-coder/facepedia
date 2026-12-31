@@ -21,7 +21,7 @@ const  fetchUserDetails = async() =>{
     userId:params.id
   }
   setLoading(true)
-  const response = await fetch("http://localhost:3000/api/user-details",{
+  const response = await fetch("/api/user-details",{
     method:"POST",
     headers:{
       "Content-Type" :"application/json"

@@ -11,7 +11,7 @@ export const AuthProvider = ({children}) => {
     //  currentUser
     const   currentUser = async() => {
 try {
-   const res= await fetch("http://localhost:3000/api/current-user",{
+   const res= await fetch("/api/current-user",{
     method:"GET",
     credentials: "include",
     headers:{

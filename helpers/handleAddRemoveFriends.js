@@ -6,7 +6,7 @@ const handleAddRemoveFriends = async (friendId) => {
         friendId: friendId,
       };
   
-      const response = await fetch("http://localhost:3000/api/add-remove-friends", {
+      const response = await fetch("/api/add-remove-friends", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

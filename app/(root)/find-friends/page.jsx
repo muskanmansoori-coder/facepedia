@@ -13,7 +13,7 @@ function Friends() {
   const fetchAllUser = async() => {
   
 try {
-  const response = await fetch("http://localhost:3000/api/all-users",{
+  const response = await fetch("/api/all-users",{
     method:"GET",
     headers:{
       "Content-Type":"application/json"

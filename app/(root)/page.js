@@ -16,7 +16,7 @@ const Home = () => {
   //fetchPost
   const fetchPost = async() => {
 try {
-  const response = await fetch("http://localhost:3000/api/post",{
+  const response = await fetch("/api/post",{
     method:"GET",
     headers:{
       "Content-Type":"application/json"
@@ -42,7 +42,7 @@ try {
   //fetchFriendList
  const fetchFriendsList = async() => {
 try {
-  const response= await fetch("http://localhost:3000/api/friends",{
+  const response= await fetch("/api/friends",{
     method:"GET",
     headers:{
       "Content-Type":"application/json"

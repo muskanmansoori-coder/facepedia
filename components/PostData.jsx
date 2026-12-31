@@ -26,7 +26,7 @@ const handleLikePost = async() => {
    const payload = {
     _id: allPost?._id
    }
-   const response = await fetch("http://localhost:3000/api/post/like",
+   const response = await fetch("/api/post/like",
     {
         method:"POST",
         headers:{
@@ -51,7 +51,7 @@ const  fetchComment = async() => {
     const payload = {
         postId:allPost?._id
     }
-    const response = await fetch("http://localhost:3000/api/post/comment/get-comment-for-post",{
+    const response = await fetch("/api/post/comment/get-comment-for-post",{
         method:"POST",
         headers:{
             "Content-Type":"application/json"
@@ -82,7 +82,7 @@ const handleuploadComment  = async() => {
         postId:allPost._id
     }
    if(comment){
-    const response= await fetch("http://localhost:3000/api/post/comment",{
+    const response= await fetch("/api/post/comment",{
         method:"POST",
         headers:{
             "Content-Type":"application/json"
